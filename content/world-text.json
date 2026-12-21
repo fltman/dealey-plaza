@@ -1,0 +1,873 @@
+{
+ "people": {
+  "zapruder": {
+   "bio": "Dallas dress manufacturer who filmed the motorcade from a concrete pedestal near the north pergola on Elm Street, steadied by his secretary. His twenty-six seconds of color film became the most studied home movie in history.",
+   "voice": "self",
+   "gender": "m",
+   "age": 58
+  },
+  "brennan": {
+   "bio": "Steamfitter who sat on a retaining wall at the corner of Elm and Houston, facing the Texas School Book Depository. He told police he saw a man fire a rifle from a sixth-floor window.",
+   "voice": "self",
+   "gender": "m",
+   "age": 44
+  },
+  "jean_hill": {
+   "bio": "Dallas schoolteacher, the Lady in Red, who stood on the south side of Elm Street with her friend Mary Moorman, about twenty-one feet from the President at the fatal shot.",
+   "voice": "self",
+   "gender": "f",
+   "age": 32
+  },
+  "holland": {
+   "bio": "Signal supervisor for the Union Terminal railroad who watched the motorcade from the top of the Triple Underpass with a group of railroad men.",
+   "voice": "self",
+   "gender": "m",
+   "age": 56
+  },
+  "tague": {
+   "bio": "Car salesman who stopped near the Triple Underpass to watch the motorcade and was nicked on the cheek by a chip of concrete when a bullet or fragment struck the curb nearby.",
+   "voice": "self",
+   "gender": "m",
+   "age": 27
+  },
+  "moorman": {
+   "bio": "Dallas housewife who stood with Jean Hill on the south side of Elm Street and took a Polaroid photograph a split second after the fatal shot.",
+   "voice": "self",
+   "gender": "f",
+   "age": 31
+  },
+  "newman": {
+   "bio": "Young electrician who stood with his wife and two small sons on the north curb of Elm Street, the closest spectators to the President at the fatal shot.",
+   "voice": "self",
+   "gender": "m",
+   "age": 22
+  },
+  "baker": {
+   "bio": "Dallas motorcycle officer riding in the motorcade who ran into the Book Depository seconds after the shots and confronted Lee Oswald in the second-floor lunchroom.",
+   "voice": "self",
+   "gender": "m",
+   "age": 28
+  },
+  "truly": {
+   "bio": "Superintendent of the Texas School Book Depository, who watched the motorcade from in front of the building and then led Officer Baker up the stairs.",
+   "voice": "self",
+   "gender": "m",
+   "age": 56
+  },
+  "frazier": {
+   "bio": "Nineteen-year-old Book Depository order filler who lived in Irving and drove Lee Oswald to work on the morning of November 22. He was on the building’s front steps when the shots were fired.",
+   "voice": "akt",
+   "gender": "m",
+   "age": 19
+  },
+  "bowers": {
+   "bio": "Railroad tower operator who sat fourteen feet up in the Union Terminal switching tower, overlooking the parking lot and the stockade fence behind the grassy knoll.",
+   "voice": "self",
+   "gender": "m",
+   "age": 38
+  },
+  "perry": {
+   "bio": "Parkland Memorial Hospital surgeon who led the effort to save the President in Trauma Room One and performed a tracheotomy through the wound in his throat.",
+   "voice": "self",
+   "gender": "m",
+   "age": 34
+  },
+  "mcclelland": {
+   "bio": "Parkland surgeon who stood at the head of the cart in Trauma Room One, holding a retractor, with a direct view of the President’s head wound.",
+   "voice": "self",
+   "gender": "m",
+   "age": 34
+  },
+  "tomlinson": {
+   "bio": "Senior engineer at Parkland Hospital who was running the emergency elevator that afternoon and found a nearly intact bullet on a stretcher in the ground-floor corridor.",
+   "voice": "self",
+   "gender": "m",
+   "age": 52
+  },
+  "landis": {
+   "bio": "Secret Service agent on Mrs. Kennedy’s detail who rode on the running board of the follow-up car directly behind the limousine. Sixty years later, in 2023, he published a new account of what he did at Parkland.",
+   "voice": "self",
+   "gender": "m",
+   "age": 28
+  },
+  "roberts": {
+   "bio": "Housekeeper at the rooming house at 1026 North Beckley Avenue in Oak Cliff, where Lee Oswald rented a tiny room under the name O. H. Lee.",
+   "voice": "self",
+   "gender": "f",
+   "age": 58
+  },
+  "markham": {
+   "bio": "Waitress who was walking to her bus stop at Tenth and Patton in Oak Cliff when she saw Officer J. D. Tippit shot, about forty-five minutes after the assassination.",
+   "voice": "self",
+   "gender": "f",
+   "age": 47
+  },
+  "brewer": {
+   "bio": "Manager of Hardy’s Shoe Store on West Jefferson Boulevard who noticed a man ducking police sirens in his doorway and followed him into the Texas Theatre.",
+   "voice": "self",
+   "gender": "m",
+   "age": 22
+  },
+  "oswald": {
+   "bio": "Twenty-four-year-old Book Depository employee and former Marine who had lived in the Soviet Union. Arrested in the Texas Theatre at about 1:50 PM, he was charged with killing Officer Tippit and the President.",
+   "voice": "self",
+   "gender": "m",
+   "age": 24
+  },
+  "fritz": {
+   "bio": "Captain of the Dallas Police Homicide and Robbery Bureau, who was waiting at the Trade Mart when the shots were fired and led the questioning of Lee Oswald.",
+   "voice": "self",
+   "gender": "m",
+   "age": 68
+  },
+  "ruby": {
+   "bio": "Owner of the Carousel Club on Commerce Street, born Jacob Rubenstein in Chicago. He was at the Dallas Morning News placing his ads at 12:30, and two days later shot Oswald in the police basement.",
+   "voice": "self",
+   "gender": "m",
+   "age": 52
+  },
+  "carlin": {
+   "bio": "Young dancer at the Carousel Club, known on stage as Little Lynn, who lived in Fort Worth. On Sunday morning, November 24, she phoned Jack Ruby to ask for twenty-five dollars.",
+   "voice": "self",
+   "gender": "f",
+   "age": 19
+  },
+  "jackie_kennedy": {
+   "bio": "First Lady of the United States, sitting at her husband’s left in the back seat of the open limousine. She stayed at his side through Parkland and stood beside Lyndon Johnson as he took the oath.",
+   "voice": "akt",
+   "gender": "f",
+   "age": 34
+  },
+  "nellie_connally": {
+   "bio": "First Lady of Texas, riding in the left jump seat directly in front of the President. Her husband, Governor John Connally, was badly wounded beside her.",
+   "voice": "self",
+   "gender": "f",
+   "age": 44
+  },
+  "jesse_curry": {
+   "bio": "Chief of the Dallas Police Department, who drove the lead car in the motorcade a short distance ahead of the President’s limousine.",
+   "voice": "self",
+   "gender": "m",
+   "age": 50
+  },
+  "marina_oswald": {
+   "bio": "Lee Oswald’s Russian-born wife, mother of two small daughters, who was living with Ruth Paine in Irving on November 22 and spoke little English.",
+   "voice": "akt",
+   "gender": "f",
+   "age": 22
+  },
+  "ruth_paine": {
+   "bio": "Quaker schoolteacher in Irving who had taken in Marina Oswald and her children. She was at home in Irving on November 22 and had helped Lee Oswald find his job at the Depository.",
+   "voice": "akt",
+   "gender": "f",
+   "age": 31
+  },
+  "acquilla_clemmons": {
+   "bio": "Domestic worker who lived near Tenth and Patton in Oak Cliff and says she saw the shooting of Officer Tippit. She was never called by the Warren Commission.",
+   "voice": "self",
+   "gender": "f",
+   "age": 40
+  },
+  "roger_craig": {
+   "bio": "Dallas County deputy sheriff, Officer of the Year in 1960, who was standing at Main and Houston when the shots were fired and joined the search on Elm Street.",
+   "voice": "self",
+   "gender": "m",
+   "age": 27
+  },
+  "ed_hoffman": {
+   "bio": "Deaf young man who had parked on the shoulder of the Stemmons Freeway west of the grassy knoll to watch the motorcade, with a view of the area behind the stockade fence. He communicated in sign language.",
+   "voice": "akt",
+   "gender": "m",
+   "age": 26
+  },
+  "julia_ann_mercer": {
+   "bio": "Young woman who drove west on Elm Street at about eleven that morning, ninety minutes before the motorcade, and was held up by a pickup truck stopped beside the grassy knoll.",
+   "voice": "self",
+   "gender": "f",
+   "age": 23
+  },
+  "umbrella_man": {
+   "bio": "Warehouse worker later identified as the Umbrella Man, who stood near the Stemmons Freeway sign on Elm Street holding an open black umbrella on a sunny day as the President passed.",
+   "voice": "self",
+   "gender": "m",
+   "age": 38
+  },
+  "roy_kellerman": {
+   "bio": "Assistant special agent in charge of the White House detail, riding in the front passenger seat of the presidential limousine.",
+   "voice": "self",
+   "gender": "m",
+   "age": 48
+  },
+  "william_greer": {
+   "bio": "Irish-born Secret Service agent who was driving the presidential limousine through Dealey Plaza.",
+   "voice": "self",
+   "gender": "m",
+   "age": 54
+  },
+  "henry_wade": {
+   "bio": "District Attorney of Dallas County, who charged Lee Oswald and briefed reporters at a crowded midnight press conference at police headquarters.",
+   "voice": "self",
+   "gender": "m",
+   "age": 49
+  },
+  "sylvia_odio": {
+   "bio": "Young Cuban exile living in Dallas whose parents were political prisoners in Cuba. She was in Dallas on November 22 and recognized Oswald as a man who had come to her door two months earlier.",
+   "voice": "self",
+   "gender": "f",
+   "age": 26
+  },
+  "david_ferrie": {
+   "bio": "New Orleans pilot and investigator for Carlos Marcello’s lawyer, and a former Civil Air Patrol captain. On November 22 he was in a New Orleans courtroom for Marcello’s trial, and that night he drove to Houston.",
+   "voice": "self",
+   "gender": "m",
+   "age": 45
+  },
+  "guy_banister": {
+   "bio": "Former FBI agent turned private detective in New Orleans, active in anti-Castro circles, whose office building also had the entrance 544 Camp Street. He was in New Orleans on November 22.",
+   "voice": "self",
+   "gender": "m",
+   "age": 62
+  },
+  "carlos_marcello": {
+   "bio": "Boss of the New Orleans Mafia, deported by Robert Kennedy’s Justice Department in 1961. On November 22 he was in federal court in New Orleans and was acquitted that afternoon.",
+   "voice": "self",
+   "gender": "m",
+   "age": 53
+  },
+  "jim_garrison": {
+   "bio": "District Attorney of New Orleans, at work in that city on November 22. In 1967 he opened the only criminal prosecution in the assassination, against businessman Clay Shaw.",
+   "voice": "self",
+   "gender": "m",
+   "age": 42
+  },
+  "richard_carr": {
+   "bio": "Steelworker who was up on the framework of the new county courthouse at Houston and Commerce, looking across at the Book Depository and the Dal-Tex Building.",
+   "voice": "self",
+   "gender": "m",
+   "age": 35
+  },
+  "marguerite_oswald": {
+   "bio": "Lee Oswald’s mother, a practical nurse in Fort Worth, who heard the news on the radio and rushed to Dallas. She insisted for the rest of her life that her son had been framed.",
+   "voice": "self",
+   "gender": "f",
+   "age": 56
+  },
+  "abraham_bolden": {
+   "bio": "First Black agent on the Secret Service White House detail, chosen by Kennedy himself, who was working out of the Chicago field office on November 22.",
+   "voice": "self",
+   "gender": "m",
+   "age": 28
+  }
+ },
+ "facts": {
+  "clue_motorcade_parkland": {
+   "person": "zapruder",
+   "question": "Where did the President’s car go after the shots?",
+   "reply": "It took off like a shot, straight down under the underpass toward the freeway. One of the Secret Service men jumped up on the back of the car. They must be racing him to a hospital. Parkland is the closest."
+  },
+  "clue_headsnap": {
+   "person": "zapruder",
+   "question": "What did you see through your viewfinder?",
+   "reply": "I saw it all through the lens. His head went forward a little, and then it was thrown back and to the left, and the right side of it just opened up. I was screaming, they killed him, they killed him, and I kept on filming."
+  },
+  "clue_three_shots": {
+   "person": "zapruder",
+   "question": "How many shots did you hear?",
+   "reply": "Three, I think. The sound seemed to come from behind me, but behind me there’s the knoll and the Depository both, and everything echoes off these buildings. I couldn’t swear to the direction. I just couldn’t."
+  },
+  "clue_brennan_window": {
+   "person": "brennan",
+   "question": "What made you look up at that building?",
+   "reply": "I was looking right at it. Sixth floor, the corner window on the east end. A white man, slender, maybe five foot ten, a hundred and sixty-five, seventy pounds. He had a rifle at the sill, taking deliberate aim, and I watched him fire the last shot."
+  },
+  "clue_brennan_fear": {
+   "person": "brennan",
+   "question": "Could you pick that man out if you saw him again?",
+   "reply": "Maybe. If you stand a man in front of me, I might tell you he looks like him, but I won’t swear to it. I’ve got a wife and kids. If this is bigger than one man, I don’t want my name on it."
+  },
+  "clue_hill_smoke": {
+   "person": "jean_hill",
+   "question": "Did you see anything on the hill across the street?",
+   "reply": "Up there on the knoll, behind that wooden fence. I saw a little puff of smoke rise up right when the shots came. Not from the building on the corner. From behind that fence, I’m telling you."
+  },
+  "clue_hill_multiple_shots": {
+   "person": "jean_hill",
+   "question": "How many shots did you hear?",
+   "reply": "More than three. Four at least, maybe six. And they weren’t all from the same place. I was twenty-one feet from the President. Everybody keeps saying three shots. I was right there, and I know what I heard."
+  },
+  "clue_hill_running_man": {
+   "person": "jean_hill",
+   "question": "What did you do right after the shots?",
+   "reply": "I saw a man running from behind that fence toward the parking lot, so I ran after him. Then a man grabbed my arm, said he was Secret Service and I was coming with him. I’m not so sure he was Secret Service."
+  },
+  "clue_holland_smoke": {
+   "person": "holland",
+   "question": "What did you see from up on the overpass?",
+   "reply": "I heard the shots, four of them, and I saw a puff of white smoke come out from under those trees behind the picket fence, six or eight feet off the ground. I’ve been around guns all my life. I know what gunsmoke looks like."
+  },
+  "clue_holland_fence": {
+   "person": "holland",
+   "question": "Did you go up behind that fence?",
+   "reply": "Ran straight back there, got there in a couple of minutes. The mud by the fence was all tramped up, footprints, like a man had stood there shifting his weight a good while. Cigarette butts too. And there’s a switch tower back there that looks right down on it."
+  },
+  "clue_holland_fake_ss": {
+   "person": "holland",
+   "question": "Was anyone still behind the fence when you got there?",
+   "reply": "Whoever stood at that fence was gone. One of the police officers back there says a man flashed him Secret Service credentials. Funny thing is, far as I know, every Secret Service man was riding in the motorcade. Nobody was posted back there."
+  },
+  "clue_tague_curb": {
+   "person": "tague",
+   "question": "What happened to your face?",
+   "reply": "Something hit the curb right by me down here near the underpass, and a chip of concrete cut my cheek. Deputy Walthers came and looked, and there’s a fresh mark on that curb. A few inches over and I’d be dead."
+  },
+  "clue_tague_math": {
+   "person": "tague",
+   "question": "Why does that mark on the curb bother you?",
+   "reply": "Count the shots. I heard three. One hit the President in the head, one hit the Governor, and one hit this curb. So what made the President grab his throat? Either one bullet hit both men, or somebody fired a fourth shot."
+  },
+  "clue_moorman_photo": {
+   "person": "moorman",
+   "question": "What’s that photograph you’re holding?",
+   "reply": "My Polaroid. I snapped it just as that last shot hit him, maybe a split second after. You can see the car, and behind it the knoll and that wooden fence, all in shadow. If anyone was back there, maybe it’s in this picture."
+  },
+  "clue_newman_direction": {
+   "person": "newman",
+   "question": "Why did you throw yourself to the ground?",
+   "reply": "The President was maybe fifteen feet from me when that shot hit his head. It came from behind us, from up on the knoll, right over our heads. I pushed my wife and my boys down on the grass and covered them. I’m sure of it."
+  },
+  "clue_newman_police_reaction": {
+   "person": "newman",
+   "question": "What did the police do after the shots?",
+   "reply": "The motorcycle officers didn’t look at that brick building. They looked up at the knoll, right behind us. One of them laid his motorcycle down and ran up the hill with his gun out. Everybody went running up there."
+  },
+  "clue_baker_lunchroom": {
+   "person": "baker",
+   "question": "Who did you run into inside the Book Depository?",
+   "reply": "Second-floor lunchroom, maybe ninety seconds after the shots. A young fella, and I had my pistol on him. He was calm, not even breathing hard. Mr. Truly said he works here, so I let him go. Lee Oswald. He’s walked out since, and the word is he rooms over in Oak Cliff."
+  },
+  "clue_baker_evidence": {
+   "person": "baker",
+   "question": "What did they find up on the sixth floor?",
+   "reply": "In the southeast corner, by the open window, boxes stacked up like a wall. A sniper’s nest. Three spent rifle shells on the floor. And over by the stairs, shoved down between boxes, a bolt-action rifle with a cheap scope. Italian, they’re saying. A Mannlicher-Carcano."
+  },
+  "clue_baker_timing": {
+   "person": "baker",
+   "question": "Could the man in the lunchroom have been the shooter?",
+   "reply": "Think about the clock. He’d have to fire that last shot, hide the rifle, cross the whole sixth floor, come down four flights, and be standing there cool as you please when I came in. About ninety seconds. Tight. I won’t say it’s impossible."
+  },
+  "clue_truly_missing": {
+   "person": "truly",
+   "question": "Is everyone who works here accounted for?",
+   "reply": "We did a head count once they sealed the building. Every man accounted for but one, Lee Oswald. He’s only worked here since October sixteenth, about five weeks. He fills orders up on the sixth floor. I gave his name to Captain Fritz right away."
+  },
+  "clue_truly_curtain_rods": {
+   "person": "truly",
+   "question": "Did Oswald bring anything with him to work today?",
+   "reply": "Wesley Frazier says Lee came in this morning with a long paper sack and told him it was curtain rods. We haven’t found any curtain rods. But the officers found a long homemade paper bag up by that window on six."
+  },
+  "clue_frazier_bag": {
+   "person": "frazier",
+   "question": "How big was the package Oswald carried?",
+   "reply": "According to his statement, Frazier saw Oswald carry a long brown paper package, one end cupped in his palm, the other tucked under his armpit. He put it at about twenty-seven inches. The rifle taken apart measures nearly thirty-five, a gap that would be argued over for decades."
+  },
+  "clue_frazier_irving": {
+   "person": "frazier",
+   "question": "Why did Oswald ride out to Irving this week?",
+   "reply": "Frazier told police that Oswald normally rode with him to Irving on Fridays to see his wife and children. This week he asked for a ride on Thursday, saying he needed curtain rods. Investigators would learn that his rifle had been kept in Ruth Paine’s garage in Irving."
+  },
+  "clue_bowers_two_men": {
+   "person": "bowers",
+   "question": "What did you see from the tower before the motorcade came?",
+   "reply": "In the half hour before, three cars I didn’t know came cruising slow through that lot, like they were looking it over. One had out-of-state plates. And two men stood by the fence near Elm. One heavy-set, middle-aged, one younger in a plaid shirt. Not railroad men."
+  },
+  "clue_bowers_flash": {
+   "person": "bowers",
+   "question": "Did you see anything at the fence when the shots came?",
+   "reply": "Right when the shots came, there was something at the fence, right where those two men had been. A flash of light, or smoke, or something. I can’t tell you exactly what. But something out of the ordinary happened there."
+  },
+  "clue_bowers_ignored": {
+   "person": "bowers",
+   "question": "Have the police followed up on what you saw?",
+   "reply": "I gave the deputies my statement. Nobody seemed much interested. They’re all over that Depository, fair enough, but nobody’s combing that parking lot or asking about those cars. Seems to me they’ve decided where the shots came from before anybody’s looked."
+  },
+  "clue_perry_entrance": {
+   "person": "perry",
+   "question": "What did the wound in the President’s throat look like?",
+   "reply": "A small wound just below the Adam’s apple, round, with clean edges. At the press conference I said it appeared to be an entrance wound. That’s how it looked to me. I made my incision right through it. The body is going to Bethesda Naval Hospital for the autopsy."
+  },
+  "clue_perry_pressured": {
+   "person": "perry",
+   "question": "Has anyone asked you to change what you said?",
+   "reply": "Since the press conference I’ve been told, more than once, to reconsider calling it an entrance wound. That it could have been an exit. I’d rather not say by whom. And no one can look at it again. My tracheotomy cut right through it."
+  },
+  "clue_perry_death_time": {
+   "person": "perry",
+   "question": "When did the President die?",
+   "reply": "Dr. Kemp Clark pronounced him dead at one o’clock. We never had a pulse. Father Oscar Huber gave him the last rites. Mrs. Kennedy was there the whole time. She slipped her wedding ring onto his finger."
+  },
+  "clue_mcclelland_rear_wound": {
+   "person": "mcclelland",
+   "question": "Where exactly was the head wound?",
+   "reply": "I stood at the head of the cart, looking straight down at it. A large gaping wound in the right rear of the skull, the occipital-parietal area, about the size of my fist. Cerebellar tissue was coming out. The doctors and nurses in that room all saw it at the back."
+  },
+  "clue_mcclelland_direction": {
+   "person": "mcclelland",
+   "question": "What does the location of that wound tell you?",
+   "reply": "Exit wounds are larger than entrance wounds. If the big wound is in the back of the head, that’s where the bullet came out. Which would mean it went in from the front. From the knoll side. That’s what it tells me as a surgeon."
+  },
+  "clue_mcclelland_autopsy_conflict": {
+   "person": "mcclelland",
+   "question": "Will the autopsy settle where that wound was?",
+   "reply": "They’re taking him to Bethesda, to Navy hospital pathologists, not forensic men, in a military room. If their report puts the big wound anywhere but the back of the head, then it’s their papers against what a room full of Parkland doctors and nurses saw with their own eyes."
+  },
+  "clue_tomlinson_stretcher": {
+   "person": "tomlinson",
+   "question": "Where exactly did you find that bullet?",
+   "reply": "I’d pushed a stretcher off the elevator and set it by another one in the hall. When I bumped it, a bullet rolled out from under the mat. But which stretcher? I can’t swear to it. There were two, and folks kept moving them around."
+  },
+  "clue_tomlinson_pristine": {
+   "person": "tomlinson",
+   "question": "What condition was the bullet in?",
+   "reply": "Near perfect. Copper-jacketed, the base a little mashed, but the nose hardly touched. Later they told me it went through two men and broke bones and lost hardly any weight. I’m no gun man. Maybe a bullet can do that. It sure didn’t look like it."
+  },
+  "clue_wright_pointed_nose": {
+   "person": "tomlinson",
+   "question": "Who did you hand the bullet to?",
+   "reply": "I gave it to Mr. O. P. Wright, our security chief, and he passed it to a Secret Service man. Mr. Wright says the one he handled had a pointed nose. The one in evidence is round on the end. You tell me if that’s the same bullet."
+  },
+  "clue_landis_bullet": {
+   "person": "landis",
+   "question": "Did you find anything in the limousine?",
+   "reply": "On top of the back seat, behind where the President sat, I found a bullet, nearly whole. At Parkland I laid it on his stretcher, the President’s, not the Governor’s. I kept that to myself for sixty years. If I’m right, maybe it worked out of his back and never went through Connally at all."
+  },
+  "clue_lbj_sworn": {
+   "person": "landis",
+   "question": "What happened with Vice President Johnson?",
+   "reply": "They kept Johnson in a little room at Parkland, and Mac Kilduff was the first to call him Mr. President. He held up the announcement. We didn’t know if they were after him too. At two thirty-eight, on Air Force One at Love Field, he took the oath with Mrs. Kennedy beside him."
+  },
+  "clue_roberts_revolver": {
+   "person": "roberts",
+   "question": "When did you last see your tenant, Mr. Lee?",
+   "reply": "About one o’clock he came busting in, never said a word. Three or four minutes in his room, then out he went zipping up a jacket, like he had something under it. Then I saw him at the bus stop. Not fifteen minutes later a policeman was shot over on Tenth Street."
+  },
+  "clue_roberts_police_car": {
+   "person": "roberts",
+   "question": "Did anything strange happen while he was inside?",
+   "reply": "While he was in his room, a police car pulled up out front real slow and went toot-toot, two little honks, and then drove on off. It wasn’t the car that usually comes by here. I thought that was mighty peculiar."
+  },
+  "clue_markham_fled": {
+   "person": "markham",
+   "question": "Which way did the man run?",
+   "reply": "He ran off down Patton toward Jefferson, shaking the empty shells out of his gun and putting new ones in while he ran. Oh Lord. People are saying he ducked into the picture show down on Jefferson, the Texas Theatre."
+  },
+  "clue_markham_tippit_details": {
+   "person": "markham",
+   "question": "Did the officer and the man speak before the shooting?",
+   "reply": "The police car pulled up beside him and they talked through the window. Then the officer got out, and the man shot him, bang, bang, bang. And then he walked over and looked at him, just looked at him, before he ran. That wasn’t no panic."
+  },
+  "clue_brewer_arrest": {
+   "person": "brewer",
+   "question": "What happened when the police came into the theatre?",
+   "reply": "They brought the house lights up and I pointed him out. Officer McDonald walked up, and he stood and said, well, it’s all over now. Then he punched McDonald and pulled a pistol. It snapped but didn’t fire. They piled on him and took him downtown to headquarters."
+  },
+  "clue_brewer_hiding": {
+   "person": "brewer",
+   "question": "Why did that man catch your eye?",
+   "reply": "Sirens going by, one after another, and there’s this fella standing in my store entrance with his back to the street, like he’s hiding from the police cars. Messed-up hair, looked scared. Soon as they passed, he slipped into the Texas Theatre without buying a ticket."
+  },
+  "clue_oswald_denial": {
+   "person": "oswald",
+   "question": "Where were you when the President was shot?",
+   "reply": "I was having lunch on the first floor. Then I went up to the second floor for a Coke, and that’s where the officer stopped me. I didn’t shoot anybody. No sir. I’m just a patsy. And I want a lawyer."
+  },
+  "clue_oswald_fpcc": {
+   "person": "oswald",
+   "question": "What were you doing in New Orleans last summer?",
+   "reply": "I handed out leaflets for the Fair Play for Cuba Committee. That’s political expression, it’s perfectly legal. Some of them had 544 Camp Street stamped on them. Who else keeps an office in that building, I couldn’t tell you."
+  },
+  "clue_oswald_russia": {
+   "person": "oswald",
+   "question": "Why did you go to the Soviet Union?",
+   "reply": "I was a radar man at Atsugi in Japan, where the U-2 flew from. In fifty-nine I went to Russia and lived in Minsk. I married Marina there. Her uncle is a colonel in the MVD. The State Department lent me money to come home. In Dallas a Russian émigré, George de Mohrenschildt, befriended us."
+  },
+  "clue_fritz_no_recording": {
+   "person": "fritz",
+   "question": "Is the interrogation being recorded?",
+   "reply": "Hours of it today, more tomorrow, and no sir, no tape recorder, no stenographer. That’s not how I work. I ask the questions and I keep my own notes. He keeps asking for some New York lawyer named Abt. He hasn’t got one."
+  },
+  "clue_mexico_city": {
+   "person": "fritz",
+   "question": "Do the federal people know anything about this man?",
+   "reply": "The FBI boys say he went to Mexico City in September, to the Cuban and Russian embassies, and talked to a Russian named Kostikov they figure is KGB. Here’s the odd part. They say the CIA’s photo and tape of Oswald down there don’t match him. That’s their department."
+  },
+  "clue_fritz_transfer": {
+   "person": "fritz",
+   "question": "When does the prisoner move to the county jail?",
+   "reply": "In a day or so. The chief wants the newsmen to see him moved, so they’ll be down in the basement. This building is full of reporters and folks walking in off the street. I’ve been told the security will be fine."
+  },
+  "clue_ruby_knowledge": {
+   "person": "ruby",
+   "question": "What brings you to police headquarters tonight?",
+   "reply": "Everybody’s here, why not me? I know half the force. I run the Carousel, five blocks from where it happened. When Henry Wade called it the Free Cuba Committee, I just helped him out. Fair Play for Cuba, I said. I read the papers, that’s all."
+  },
+  "clue_ruby_parkland": {
+   "person": "ruby",
+   "question": "Were you out at Parkland Hospital this afternoon?",
+   "reply": "Parkland? No. I was at the Morning News placing my ads, then I went home. Seth Kantor says he saw me there around one thirty and we talked? Seth’s a nice fella, but he’s mistaken. What would I be doing at a hospital?"
+  },
+  "clue_ruby_police_access": {
+   "person": "ruby",
+   "question": "How do you know so many of the officers here?",
+   "reply": "I take care of these boys. Free drinks, a sandwich, a ticket to the show. They know me, I walk in and out, nobody looks twice. And sure, I carry a little Colt Cobra, a thirty-eight. A man in my line carries cash."
+  },
+  "clue_carlin_wire": {
+   "person": "carlin",
+   "question": "What happened Sunday morning?",
+   "reply": "I called Jack because I needed twenty-five dollars for rent. He wired it from the Western Union on Main Street, and the receipt says eleven seventeen. At eleven twenty-one he shot Oswald in the police basement. Four minutes. He left his dog Sheba out in the car."
+  },
+  "clue_carlin_mob_calls": {
+   "person": "carlin",
+   "question": "Was Jack acting differently before the assassination?",
+   "reply": "He was on the phone all the time, long distance, Chicago, New Orleans, Miami, back office with the door shut. I heard him say Barney, and some Italian name. He was jumpy, not himself. I wasn’t supposed to be listening. Now people say those were mob people."
+  },
+  "clue_back_brace": {
+   "person": "jackie_kennedy",
+   "question": "Was the President wearing anything under his shirt?",
+   "reply": "The record shows the President wore a rigid back brace that day, laced tight for his chronic back pain. Some doctors and researchers have argued that after the first bullet struck, the brace held him upright, unable to slump down, when the fatal shot came seconds later."
+  },
+  "clue_jfk_premonition": {
+   "person": "jackie_kennedy",
+   "question": "What did the President say that morning in Fort Worth?",
+   "reply": "According to aide Kenneth O’Donnell, in their hotel suite that morning the President remarked to her that it would not be very difficult to shoot a president. All anyone would need, he said, was a high building and a rifle with a telescopic sight."
+  },
+  "clue_last_words": {
+   "person": "jackie_kennedy",
+   "question": "What was the last thing said in the car before the shots?",
+   "reply": "By Nellie Connally’s account, she turned and said, Mr. President, you can’t say Dallas doesn’t love you. He answered, No, you certainly can’t. Those are the last words anyone recorded him saying. Seconds later the first shot was fired."
+  },
+  "clue_separate_bullets": {
+   "person": "nellie_connally",
+   "question": "Did one shot hit both the President and your husband?",
+   "reply": "No. I heard a shot, I turned and saw the President with his hands at his throat. John wasn’t hit yet. Then John was hit, by another bullet. Then the last one. They were separate shots. I know what I saw, and I’ll never say otherwise."
+  },
+  "clue_connally_wounds": {
+   "person": "landis",
+   "question": "How badly was Governor Connally hurt?",
+   "reply": "He was hit in the back, and the bullet came out his chest and smashed a rib, then went through his right wrist and into his left thigh. Mrs. Connally had pulled him down into her lap. Both men came into Parkland covered in blood."
+  },
+  "clue_jackie_trunk": {
+   "person": "jackie_kennedy",
+   "question": "What did Mrs. Kennedy do after the last shot?",
+   "reply": "After the fatal shot she climbed out onto the trunk of the moving limousine. She told the Warren Commission she had no memory of it. Agent Clint Hill, who leapt onto the car and pushed her back into the seat, believed she was reaching for a piece of her husband’s skull."
+  },
+  "clue_route_change": {
+   "person": "jesse_curry",
+   "question": "How did the motorcade end up on Elm Street?",
+   "reply": "The route ran down Main, right on Houston, then a hard left onto Elm, past the Book Depository. The Morning News printed it on the nineteenth. That turn slowed the cars to about eleven miles an hour, right under that building. A sharp turn and a slow car, that’s what you try to avoid."
+  },
+  "clue_ss_drinking": {
+   "person": "jesse_curry",
+   "question": "Were the President’s agents fit for duty this morning?",
+   "reply": "I’m hearing some of his agents were out after midnight at a Fort Worth place called The Cellar. Nine of them, the story goes, some there till five in the morning, and the manager says they were drinking Everclear. Those men were guarding the President a few hours later."
+  },
+  "clue_curry_no_proof": {
+   "person": "jesse_curry",
+   "question": "Can you prove who fired from that window?",
+   "reply": "Honestly? We don’t have any proof that Oswald fired the rifle. No one has been able to put him in that window with a gun in his hand. We’ve got the rifle, the shells, a palm print. That’s a lot. But putting him at that window, that’s another thing."
+  },
+  "clue_greer_slowdown": {
+   "person": "roy_kellerman",
+   "question": "What did the driver do after the first shot?",
+   "reply": "I yelled to Bill, let’s get out of here, we’re hit. And Bill turned around to look back at the President, and then again. Those were long seconds. The last shot came while we were barely rolling. Then he floored it. Whether a man just freezes, I can’t judge."
+  },
+  "clue_kellerman_flurry": {
+   "person": "roy_kellerman",
+   "question": "What did you hear from the front seat?",
+   "reply": "After the first noise I heard the President say, my God, I am hit. I’m sure of it. Then a flurry of shells came into the car, it was that fast. It didn’t sound like three evenly spaced shots from one rifle to me."
+  },
+  "clue_limo_evidence_destroyed": {
+   "person": "roy_kellerman",
+   "question": "What’s happening to the car now?",
+   "reply": "Some of the boys were sponging the blood off the back seat right here at the hospital. The car goes back to Washington tonight on a cargo plane. The windshield’s cracked, and some say there’s a hole in it. That car is the crime scene. It ought to be sealed, not scrubbed."
+  },
+  "clue_umbrella_signal": {
+   "person": "umbrella_man",
+   "question": "What were you doing as the motorcade passed?",
+   "reply": "Standing on the curb by the freeway sign, pumping my black umbrella up as the car came by. People say I did it right when the shots hit him, like some kind of signal. A fellow beside me raised his fist, then we both sat down on the curb. I didn’t know him."
+  },
+  "clue_umbrella_explanation": {
+   "person": "umbrella_man",
+   "question": "Why the umbrella, on a sunny day?",
+   "reply": "To heckle him. It was about his daddy, Joe Kennedy, and Chamberlain’s umbrella, the appeasement at Munich. Nobody got the joke. I kept quiet fifteen years. If Guinness had a category for the wrong man in the wrong place doing the wrong thing, I’d be number one."
+  },
+  "clue_mercer_rifle_case": {
+   "person": "julia_ann_mercer",
+   "question": "What did you see on Elm Street that morning?",
+   "reply": "Around eleven, a green pickup was stopped on Elm by the knoll. A young man pulled a long package out of the back, wrapped in paper, shaped like a gun case, and carried it up the grass toward the fence. A policeman stood right there and did nothing."
+  },
+  "clue_mercer_ruby_driver": {
+   "person": "julia_ann_mercer",
+   "question": "Did you see who was driving the truck?",
+   "reply": "I looked the driver right in the face, a heavy-set man. On Sunday I watched Jack Ruby shoot Oswald on television, and it was him. I told the FBI. Years later I read my statements, and they’d been changed. I’m telling you what I saw."
+  },
+  "clue_hoffman_gunman": {
+   "person": "ed_hoffman",
+   "question": "What did Hoffman see from the freeway?",
+   "reply": "As Hoffman later signed it, a man in a suit and hat stood behind the wooden fence with a rifle and fired over it toward the car. He then handed the rifle to a second man dressed like a railroad worker, who put it in a bag and walked calmly away along the tracks."
+  },
+  "clue_hoffman_silenced": {
+   "person": "ed_hoffman",
+   "question": "Did Hoffman tell anyone what he saw?",
+   "reply": "According to Hoffman, he ran to a policeman and tried to sign what he had seen, but was waved away. That night his father told him to keep quiet, it was too dangerous. The FBI did not interview him until 1977. His two men behind the fence echo what Lee Bowers saw there."
+  },
+  "clue_clemmons_two_men": {
+   "person": "acquilla_clemmons",
+   "question": "What did you see by the police car?",
+   "reply": "There was two men by that police car. The one that shot him was kind of chunky, kind of short. Not skinny like the boy on the television. After he shot, he waved to the other man, and they went off different ways. Nobody from the Warren people ever asked me."
+  },
+  "clue_clemmons_threatened": {
+   "person": "acquilla_clemmons",
+   "question": "Has anyone tried to keep you quiet?",
+   "reply": "After I talked, a man came to my house. He had a gun. He said if I told what I saw, I might get killed. I don’t know who sent him. I don’t open my door now till I look out the curtain."
+  },
+  "clue_craig_rambler": {
+   "person": "roger_craig",
+   "question": "What did you see on Elm Street after the shots?",
+   "reply": "About fifteen minutes after, a man came running down the knoll and jumped into a light-colored Nash Rambler station wagon. Later, in Fritz’s office, I said that’s the man. Oswald said, that station wagon belongs to Mrs. Paine, don’t try to tie her into this. Fritz says I was never in that room."
+  },
+  "clue_craig_persecution": {
+   "person": "roger_craig",
+   "question": "What has it cost you to tell this story?",
+   "reply": "Everything. I was Officer of the Year in 1960. Then the Warren Report changed my words, and the sheriff fired me. I’ve been shot at. My wife left me. I’m no conspiracy nut. I’m a lawman who reported what he saw, and they’ve been taking me apart ever since."
+  },
+  "clue_witness_deaths": {
+   "person": "roger_craig",
+   "question": "Are other witnesses in danger?",
+   "reply": "Lee Bowers, the tower man, dead in a car wreck in sixty-six. Dorothy Kilgallen, dead after she interviewed Ruby. David Ferrie, dead days after Garrison named him. People are keeping a list, and it keeps getting longer. Call it coincidence if you like. I don’t sleep much."
+  },
+  "clue_carr_daltex_man": {
+   "person": "richard_carr",
+   "question": "What did you see from up on the courthouse steel?",
+   "reply": "From up there I could see the Depository and the Dal-Tex Building across from it. In a high window, a heavy-set man in a hat, tan sport coat, horn-rimmed glasses. After the shots I saw him again on the street, walking fast, and then a Nash Rambler station wagon took off."
+  },
+  "clue_carr_fbi_silenced": {
+   "person": "richard_carr",
+   "question": "What happened when you told the FBI?",
+   "reply": "The agent said, if you didn’t see Lee Harvey Oswald up in the School Book Depository with a rifle, I don’t want to hear what you have to say. That’s what I got. Later my car was bombed and somebody took shots at me. I testified anyway, at the trial in New Orleans."
+  },
+  "clue_marina_rifle": {
+   "person": "marina_oswald",
+   "question": "Where did Lee keep his rifle?",
+   "reply": "According to her testimony, Marina knew Lee kept a rifle wrapped in a blanket in Ruth Paine’s garage. He came to Irving on Thursday night, unusual for him, saying he needed curtain rods. When police lifted the blanket on Friday afternoon, the rifle was gone."
+  },
+  "clue_marina_walker": {
+   "person": "marina_oswald",
+   "question": "Had Lee ever shot at anyone before?",
+   "reply": "Marina told the Warren Commission that in April 1963 Lee fired at retired General Edwin Walker through a window of his Dallas home, and told her about it afterward. The bullet narrowly missed. The Commission concluded he had used the same Mannlicher-Carcano rifle."
+  },
+  "clue_marina_ring": {
+   "person": "marina_oswald",
+   "question": "Did Lee leave anything behind that morning?",
+   "reply": "According to Marina, Lee was gone when she woke on Friday morning. He had left his wedding ring in a cup on the dresser, and a hundred and seventy dollars in his wallet, nearly all the money he had. To many, it looked like a man who did not expect to come back."
+  },
+  "clue_paine_job": {
+   "person": "ruth_paine",
+   "question": "How did Oswald get the job at the Book Depository?",
+   "reply": "According to her testimony, a neighbor, Linnie Mae Randle, mentioned over coffee that the Depository might be hiring. Ruth Paine phoned the superintendent, and Oswald started there on October sixteenth. The motorcade route past the building was not settled until weeks later."
+  },
+  "clue_odio_visit": {
+   "person": "sylvia_odio",
+   "question": "Who came to your door in September?",
+   "reply": "Three men, one evening. Two Latins who called themselves Leopoldo and Angel, from our movement, and a quiet American they called Leon Oswald. The next day Leopoldo phoned. He said the American was kind of loco, that he’d said Kennedy should have been killed after the Bay of Pigs."
+  },
+  "clue_odio_framing": {
+   "person": "sylvia_odio",
+   "question": "Why would they bring that American to you?",
+   "reply": "Why call me back the next day, just to be sure I remembered the American and his ugly words? When I saw Oswald on television I nearly fainted. Someone was tying his name to Cubans and to killing Kennedy. The Warren Commission doubted me. The House committee called me essentially credible."
+  },
+  "clue_ferrie_oswald_cap": {
+   "person": "david_ferrie",
+   "question": "Did you know Lee Harvey Oswald?",
+   "reply": "Oswald? Never met him. Look, I commanded Civil Air Patrol squadrons here in New Orleans. Hundreds of cadets, all those skinny kids in uniform. If one of them back in fifty-five was named Oswald, I don’t remember him. Show me a picture. Go ahead, show me."
+  },
+  "clue_ferrie_houston_trip": {
+   "person": "david_ferrie",
+   "question": "Where were you on the night of November twenty-second?",
+   "reply": "Houston. I drove there that night with two young friends, three hundred and fifty miles through a thunderstorm, to go ice skating. And goose hunting. Is that a crime? I’d spent the day in court for Mr. Marcello’s lawyer. A man needs to relax."
+  },
+  "clue_ferrie_death": {
+   "person": "david_ferrie",
+   "question": "Why are you so afraid of Garrison’s investigation?",
+   "reply": "You know what this news story does to me? I’m a dead man. From here on, believe me, I’m a dead man. And Garrison’s people are hunting for my friend Eladio del Valle down in Miami too. Write that down."
+  },
+  "clue_banister_544": {
+   "person": "guy_banister",
+   "question": "Why is 544 Camp Street on those pro-Castro leaflets?",
+   "reply": "544 Camp is just the side door to my building. The kid with the Fair Play for Cuba leaflets? Ask my secretary, Delphine Roberts. She’ll tell you she saw him up here more than once. Whether she’s right, and what he was doing here, that’s my business."
+  },
+  "clue_banister_cia_ops": {
+   "person": "guy_banister",
+   "question": "What kind of work goes on in this office?",
+   "reply": "I help the Cuban boys who want their country back. Kennedy left them to die on the beach at the Bay of Pigs. There are training camps across the lake. I’ve done work for Wray Gill, Carlos Marcello’s lawyer, same as Dave Ferrie. Washington knows what we do. Put it that way."
+  },
+  "clue_marcello_motive": {
+   "person": "carlos_marcello",
+   "question": "Why would anyone say you hated the Kennedys?",
+   "reply": "In sixty-one Bobby Kennedy had men grab me off the street and fly me to Guatemala like a sack of potatoes. They say I told a man, you cut off a dog’s tail, he keeps biting. Cut off the head, the dog dies. And Bobby without his brother? They say a lot of things."
+  },
+  "clue_ruby_mob_network": {
+   "person": "ruby",
+   "question": "Who were you calling long distance these past weeks?",
+   "reply": "Business. My troubles with the variety artists’ union. So I called Barney Baker, Irwin Weiner up in Chicago, Lewis McWillie, Nofio Pecora in New Orleans. So what if Nofio runs with Carlos Marcello’s crowd? In my business you know everybody."
+  },
+  "clue_marcello_confession": {
+   "person": "carlos_marcello",
+   "question": "Have you ever admitted any part in the assassination?",
+   "reply": "Some fella in a prison cell tells the FBI Carlos Marcello confessed. That I set up the boy and had Ruby close his mouth. Prison talk. On November twenty-second I sat in federal court all day in New Orleans, and that afternoon the jury set me free."
+  },
+  "clue_garrison_shaw_cia": {
+   "person": "jim_garrison",
+   "question": "What did the Clay Shaw trial prove?",
+   "reply": "The jury acquitted Clay Shaw in 1969, in under an hour. I accept that. But Richard Helms of the CIA later admitted under oath that Shaw had been a contact of the Agency’s domestic service. That proves no murder. But they told the world I was a fool for saying it."
+  },
+  "clue_garrison_544_nexus": {
+   "person": "jim_garrison",
+   "question": "What ties New Orleans to Dallas?",
+   "reply": "One building. Oswald stamped 544 Camp Street on his pro-Castro leaflets, and through that same door sat Guy Banister, the anti-Castro former FBI man, with David Ferrie, who worked for Carlos Marcello’s lawyer. Intelligence, the mob, Cuban exiles, under one roof. I was the first to say it out loud."
+  },
+  "clue_garrison_zapruder": {
+   "person": "jim_garrison",
+   "question": "Why did you show the Zapruder film in court?",
+   "reply": "Because the people had never seen it. Life magazine bought it and locked it away. In 1969, at the Shaw trial, I subpoenaed it and ran it for the jury. When his head went back and to the left, you could hear the gasps. The American people deserved to see that."
+  },
+  "clue_bolden_chicago_plot": {
+   "person": "abraham_bolden",
+   "question": "What happened in Chicago weeks before Dallas?",
+   "reply": "In early November the President was due in Chicago for a motorcade. We had word of a plot. Thomas Arthur Vallee, an ex-Marine tied to anti-Castro Cubans, was picked up with weapons, and the trip was called off. Sound familiar? As far as I know, the Warren Commission never heard it."
+  },
+  "clue_bolden_silenced": {
+   "person": "abraham_bolden",
+   "question": "What happened when you tried to testify?",
+   "reply": "I went to Washington to tell the Warren Commission staff. Before I could, I was arrested, charged with trying to sell a Secret Service file. The key witness later admitted the prosecutor told him to lie. I was sentenced to six years. In 2022 President Biden pardoned me."
+  },
+  "clue_wade_corrected": {
+   "person": "henry_wade",
+   "question": "What happened at the press conference tonight?",
+   "reply": "I told them Oswald was a member of the Free Cuba Committee. And a fella standing on a table in the back, Jack Ruby, runs a club downtown, sings out, that’s Fair Play for Cuba, Henry. He had it right and I had it wrong. Didn’t think twice about it. Maybe I should have."
+  },
+  "clue_wade_chaos": {
+   "person": "henry_wade",
+   "question": "How secure is this building tonight?",
+   "reply": "Secure? Look at it. Over a hundred reporters and cameramen on the third floor, cables everywhere, and folks in off the street nobody’s checked. No passes, no screening. Anybody can walk in here. Jack Ruby did, more than once today, and nobody stopped him."
+  },
+  "clue_hosty_surveillance": {
+   "person": "marguerite_oswald",
+   "question": "Did the FBI know about Lee before Dallas?",
+   "reply": "Of course they knew! Agent Hosty kept coming round to see Marina. They were watching my boy and never warned the Secret Service. And now they admit Lee left a note at the FBI office before Dallas, and after he was dead Hosty destroyed it, on his boss’s orders."
+  },
+  "clue_marguerite_intelligence": {
+   "person": "marguerite_oswald",
+   "question": "Why do you believe Lee worked for the government?",
+   "reply": "A poor Marine learns Russian at a base in Japan where the U-2 spy planes fly. He walks into Russia, gets a job and a flat, and the State Department lends him money to come home. Then this de Mohrenschildt befriends him. My son was an agent. I’m his mother. I know."
+  },
+  "clue_paine_blanket": {
+   "person": "ruth_paine",
+   "question": "What did police find in the garage?",
+   "reply": "She told the Warren Commission she had known something was stored in a blanket in her garage but never looked inside. On Friday afternoon, when an officer lifted the blanket, it hung empty and limp. The rifle was gone, a key link in the chain of evidence."
+  },
+  "clue_greer_delay": {
+   "person": "william_greer",
+   "question": "Why didn’t you speed up after the first shot?",
+   "reply": "I thought it was a motorcycle backfire. I looked back over my shoulder at the President, then Roy shouted, and I looked back again. It was only seconds, but it was too long. The last shot hit while I was turned around. I should have swerved the car."
+  }
+ },
+ "places": {
+  "dealey_plaza": {
+   "search": "Pigeons wheel off the Depository roof as sirens howl down Elm Street. People lie flat on the grass, a mother sobs, a police motorcycle lies tipped against the curb, and fingers point two ways at once: up at the sixth floor, and up the knoll toward the wooden fence. On the roof, the Hertz clock reads twelve thirty-one."
+  },
+  "tsbd": {
+   "search": "Inside the Depository, dust hangs in the stairwell light and the floors smell of cardboard and oil. On the sixth floor, by the southeast corner window, cartons form a low wall and three brass cartridge cases lie on the boards. Near the back stairs, deputies crouch over a rifle wedged between stacked boxes."
+  },
+  "grassy_knoll": {
+   "search": "Behind the five-foot stockade fence the ground is soft and muddy, trampled with footprints, and cigarette butts lie by the boards. Parked cars bake in the noon sun, one with mud on its bumper. Through the gaps in the fence you can see Elm Street sloping toward the underpass, close enough to hit with a thrown stone."
+  },
+  "triple_underpass": {
+   "search": "Wind rattles along the concrete railroad bridge where the railroad men stood watching. Below, traffic crawls again through the three lanes, and down on Main Street a deputy kneels by the curb, studying a fresh gray smear where something struck the concrete. From up here the whole plaza, and the fence on the knoll, lies in plain view."
+  },
+  "railroad_tower": {
+   "search": "The switching tower’s windows look down on a gravel lot crowded with parked cars and, beyond it, the back of the stockade fence. Levers line the floor, a radio crackles, and a logbook records the morning’s train movements. From up here you could see anyone standing at that fence, and any car rolling slowly through the lot."
+  },
+  "parkland_hospital": {
+   "search": "Outside the emergency entrance the President’s limousine sits empty, its back seat dark with blood, red roses crushed on the floor. Inside, the corridor smells of antiseptic. Nurses hurry past with soaked towels, and grim agents guard the door of Trauma Room One. Down the hall, a lone stretcher stands by the elevator."
+  },
+  "rooming_house": {
+   "search": "The house on North Beckley is quiet, a lace curtain stirring at the front window. A tiny room off the living room holds a narrow bed, a few clothes on hangers, and an empty pistol holster. The housekeeper keeps glancing out at the curb, where a police car stopped and honked."
+  },
+  "tippit_scene": {
+   "search": "Patrol car number ten sits at the curb on Tenth Street, its door open, the radio squawking. Blood darkens the pavement by the front wheel. Neighbors point toward Patton, where spent cartridge cases glint in the grass of a corner yard. Behind a gas station a block south, police pull a light-colored jacket from under a parked car."
+  },
+  "texas_theatre": {
+   "search": "The theatre smells of popcorn and cigarette smoke. On the screen, War Is Hell flickers over rows of empty seats until the house lights snap on. Policemen move down the aisles, and near the back of the center section a seat is torn, the floor scattered with popcorn after a struggle."
+  },
+  "dallas_police_hq": {
+   "search": "The third-floor hallway is a solid wall of reporters, cables snaking across the floor, flashbulbs popping whenever the homicide office door opens. Men without passes wander in from the street. Behind a glass partition a detective writes notes by hand. There is no tape recorder anywhere in the room."
+  },
+  "carousel_club": {
+   "search": "Upstairs on Commerce Street the club is dark, chairs upended on the tables and the stage curtain drawn. A hand-lettered sign says the club is closed out of respect. In the back office a telephone sits on a cluttered desk beside a list of long-distance numbers in Chicago, New Orleans and Miami."
+  },
+  "western_union": {
+   "search": "A narrow counter, a clock on the wall, and a clerk who remembers a stocky man in a hat. The money order stub is stamped eleven seventeen. From the doorway you can look down Main Street toward the police building, barely a block away, where the ramp to the basement opens onto the street."
+  },
+  "camp_street_544": {
+   "search": "A three-story corner building of soot-streaked granite in the old commercial district. On the Camp Street side a small door reads five forty-four. Around the corner, the same building is five thirty-one Lafayette Street. Up the narrow stairs, a few dusty pro-Castro leaflets lie in a box, the Camp Street address stamped on them."
+  },
+  "mexico_city_embassies": {
+   "search": "On a leafy avenue, the Soviet embassy and the Cuban consulate stand close together behind high walls. Across the street, behind a curtained window, a camera with a long lens watches the gates. A surveillance photo and the transcript of an intercepted phone call carry the name Lee Oswald, but the man in the picture is someone else."
+  },
+  "bethesda_naval": {
+   "search": "The tower of the naval hospital glows against the night sky. In the morgue, the room is crowded with officers in uniform, agents and technicians, and flashbulbs pop as photographs are taken. On a steel counter lie the pathologist’s handwritten notes, notes that will soon be burned in a fireplace."
+  },
+  "love_field": {
+   "search": "Inside Air Force One the cabin is hot and crowded, the blinds drawn. A federal judge holds a small black missal, and a photographer braces himself to frame the shot. Beside the new President stands Mrs. Kennedy, her pink suit still stained with her husband’s blood. The engines are already turning."
+  },
+  "hotel_texas": {
+   "search": "Suite eight fifty is quiet, the breakfast trays not yet cleared. Paintings lent by local collectors still hang on the walls. A damp raincoat lies over a chair, and through the window you look down on the parking lot where the President spoke to a crowd in the morning drizzle."
+  },
+  "trade_mart": {
+   "search": "Under the Trade Mart’s high skylit court, balconies frame long tables set for two thousand six hundred guests. Plates sit untouched as the food goes cold. Waiters stand frozen around a transistor radio, and an empty head table waits beneath the presidential seal for a guest who will never arrive."
+  },
+  "irving_paine_house": {
+   "search": "A neat ranch house on a quiet street, toys scattered in the yard. In the cramped garage, among boxes of household goods and a workbench, a green and brown blanket lies on the concrete, still tied with string, flat and empty. Inside, a baby cries and a television drones the news."
+  },
+  "ruby_apartment": {
+   "search": "The apartment smells of dogs and stale cigarettes. Newspapers about the assassination are piled on a chair, a dachshund paces by the door, and in a dresser drawer lies an empty revolver box. A scrap of paper by the telephone carries numbers with Chicago and New Orleans area codes."
+  },
+  "oak_cliff_tenth_patton": {
+   "search": "Small frame houses line Tenth Street, curtains twitching as you pass. On one porch a woman watches without opening her screen door. The sidewalk where the officer fell has been hosed down, but neighbors still argue in low voices about what they saw, and about how many men they saw."
+  },
+  "dal_tex_building": {
+   "search": "The Dal-Tex Building’s upper windows look straight down Elm Street, across from the Depository. In a back corridor dust lies thick on the sills, and a freight elevator clanks somewhere below. Outside, officers lead away a young man who says he only went in to use a telephone."
+  },
+  "garrison_office": {
+   "search": "Cigarette smoke hangs under the fluorescent lights. A corkboard is covered with names and arrows: Oswald, Ferrie, Banister, Shaw. The twenty-six volumes of the Warren Commission, bristling with paper markers, crowd the desk, and a stack of unanswered press calls sits by the phone."
+  },
+  "camp_street_office": {
+   "search": "Up a narrow staircase, the detective agency is crowded with filing cabinets, gun cases and stacks of right-wing pamphlets. Drawer labels read Anti-Castro Activities and Civil Rights Program, and one folder is marked Fair Play for Cuba Committee. A half-empty bottle stands in the desk drawer."
+  },
+  "marcello_estate": {
+   "search": "Churchill Farms stretches flat and green into cypress swamp, the air thick with mosquitoes and the smell of wet earth. A white farmhouse stands at the end of a shell road. On the porch sit a pot of coffee, a box of cigars and a stack of court papers from the deportation fight."
+  },
+  "odio_apartment": {
+   "search": "A small, tidy apartment with a crucifix above the door and photographs of parents imprisoned in Cuba on the bookshelf. Children’s toys lie by the couch. Through the peephole you see the landing where three men once stood one evening, one of them a quiet American."
+  },
+  "dealey_plaza_periphery": {
+   "search": "Along the north curb of Elm, near the Stemmons Freeway sign, the grass is flattened where two men sat calmly while everyone else ran. Up the slope, the parking lot opens onto the rail yards, and out on the freeway shoulder cars slow down to stare. Here stand the witnesses nobody took a statement from."
+  },
+  "secret_service_detail": {
+   "search": "The midnight-blue Lincoln sits at the emergency dock, its rear seat a mess of blood, bone and crushed roses. A crack spiders across the windshield, and the chrome strip above it is dented. An agent with a bucket and sponge is already wiping down the leather."
+  },
+  "midnight_press_conf": {
+   "search": "The assembly room is packed shoulder to shoulder, television lights blinding, reporters standing on tables. The prisoner, his eye bruised, is pushed onto a small stage and pulled away within minutes. At the back of the room, a stocky man in a dark suit and hat stands on a table among the newsmen."
+  }
+ }
+}
