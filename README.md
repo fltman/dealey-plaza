@@ -4,6 +4,8 @@ A deduction game for one to six detectives, set in Dallas on Friday, November 22
 
 ![Dealey Plaza](docs/dealey-plaza.jpg)
 
+▶ **[Watch the product video](docs/dealey-plaza-product-video.mp4)** (3:27, English, [subtitles](docs/dealey-plaza-product-video.srt)). Full HD: [Releases](https://github.com/fltman/dealey-plaza/releases/latest).
+
 > The game is a fictional puzzle built on real lines of investigation. Every case draws a hypothesis, not the truth. The Warren Commission concluded in 1964 that Lee Harvey Oswald fired the shots alone; the House committee's 1979 finding of a probable conspiracy rested on acoustic evidence that the National Academy of Sciences rejected in 1982. No living person is named as a shooter. The Kennedy family, Ed Hoffman (who was deaf) and living people tied to speculation do not speak for themselves: the narrator reads their statements from the case file.
 
 ## Build from source
